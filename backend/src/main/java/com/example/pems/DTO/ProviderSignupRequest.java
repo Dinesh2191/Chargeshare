@@ -8,3 +8,4 @@ public record ProviderSignupRequest(
         String password
 ) {
 }
+

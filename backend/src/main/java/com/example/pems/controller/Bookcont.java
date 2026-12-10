@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/book")
-@CrossOrigin(origins ={ "http://localhost:5173", "http://10.181.249.60:5173"})
+@CrossOrigin(origins ={ "http://localhost:5173", "http://10.181.249.60:5173", "https://chargeshare-tau.vercel.app"})
 public class Bookcont {
 
 @Autowired
@@ -28,3 +28,4 @@ public class Bookcont {
         bookservice.deleteBooking(id);
     }
 }
+

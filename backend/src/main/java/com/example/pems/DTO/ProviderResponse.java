@@ -6,3 +6,4 @@ public record ProviderResponse(
         String email
 ) {
 }
+

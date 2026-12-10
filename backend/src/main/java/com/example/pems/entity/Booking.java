@@ -29,3 +29,4 @@ public class Booking {
         this.paymentMethod = paymentMethod;
     }
 }
+

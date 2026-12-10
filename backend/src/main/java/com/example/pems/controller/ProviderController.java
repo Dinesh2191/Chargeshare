@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/providers")
-@CrossOrigin(origins = {"http://localhost:5173","http://10.181.249.60:5173"})
+@CrossOrigin(origins = {"http://localhost:5173","http://10.181.249.60:5173", "https://chargeshare-tau.vercel.app"})
 public class ProviderController {
 
     private final ProviderService service;
@@ -40,3 +40,4 @@ public class ProviderController {
         return ResponseEntity.ok(response);
     }
 }
+

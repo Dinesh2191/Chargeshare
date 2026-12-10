@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/user")
-@CrossOrigin(origins ={ "http://localhost:5173","http://10.181.249.60:5173"})
+@CrossOrigin(origins ={ "http://localhost:5173","http://10.181.249.60:5173", "https://chargeshare-tau.vercel.app"})
 
 public class Usercon {
     @Autowired
@@ -29,3 +29,4 @@ public class Usercon {
 
 
 }
+
