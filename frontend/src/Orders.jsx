@@ -15,7 +15,7 @@ function Orders() {
   const fetchBookings = async () => {
     try {
 
-      const response = await fetch("http://localhost:8080/book");
+      const response = await fetch("https://chargeshare-production-6f7bf347.up.railway.app/book");
 
       if (!response.ok) {
         throw new Error("Failed to fetch bookings");
@@ -51,7 +51,7 @@ function Orders() {
     try {
 
       const response = await fetch(
-        `http://localhost:8080/booking/${id}`,
+        `https://chargeshare-production-6f7bf347.up.railway.app/booking/${id}`,
         {
           method: "DELETE"
         }

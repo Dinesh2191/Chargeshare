@@ -3,7 +3,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./ProviderAuth.css";
 
-const API_URL = "http://localhost:8080/api/providers";
+const API_URL = "https://chargeshare-production-6f7bf347.up.railway.app/api/providers";
 
 export default function ProviderAuth() {
   const navigate = useNavigate();
@@ -229,3 +229,4 @@ export default function ProviderAuth() {
     </div>
   );
 }
+

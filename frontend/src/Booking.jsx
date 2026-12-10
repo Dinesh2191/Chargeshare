@@ -94,7 +94,7 @@ function Booking() {
     try {
 
       const response = await fetch(
-        "http://localhost:8080/book",
+        "https://chargeshare-production-6f7bf347.up.railway.app/book",
         {
           method: "POST",
 
@@ -193,7 +193,7 @@ function Booking() {
     try {
 
       const response = await fetch(
-        `http://localhost:8080/booking/${bookingId}`,
+        `https://chargeshare-production-6f7bf347.up.railway.app/booking/${bookingId}`,
         {
           method: "DELETE"
         }

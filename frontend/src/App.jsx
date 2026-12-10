@@ -867,7 +867,7 @@ function HomePage() {
     try {
 
       const response = await fetch(
-        "http://localhost:8080/user"
+        "https://chargeshare-production-6f7bf347.up.railway.app/user"
       );
 
 
@@ -1992,3 +1992,4 @@ function App() {
 }
 
 export default App;
+
